@@ -10,7 +10,7 @@ L'idée : prévoir les moments où l'électricité est la plus propre, pour que 
 
 ## 2. Ce que je veux apprendre
 
-À la fin du projet, je sais pratiquer les six compétences d'un·e data scientist :
+À la fin du projet, je sais bien appliquer les six compétences d'une data scientist :
 
 1. Collecter, nettoyer et explorer des données réelles.
 2. Évaluer rigoureusement un modèle (découpage temporel, méthodes de référence).
