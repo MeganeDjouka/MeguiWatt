@@ -1,0 +1,16 @@
+## Compte rendu — Étape N : nom de l'étape (vX.Y.Z)
+
+**Ce qui est fait**
+- …
+
+**Résultat clé** (un chiffre, un tableau ou un graphique)
+- …
+
+**Difficultés rencontrées**
+- …
+
+**Avis ou décision demandé**
+- …
+
+**Prochaine étape**
+- …
